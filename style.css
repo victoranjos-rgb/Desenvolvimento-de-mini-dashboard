@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rajdhani:wght@300;400;500;600;700&family=Teko:wght@300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --vermelho-padrao: #ff4654;
+    --vermelho-secundario: #ba3a46;
+    --fundo: #0B0B0F;
+    --preto-hover: #18181B;
+    --fundo-lateral: #1F3A56;
+    --destaque: #1A1A1A;
+    --dourado: #C5B174;
+    --off-white: #ECE8E1;
+    --texto: #a0a0a0;
+    --icons: #5E5E5E;
+    --vermelho-borda: #BD3944;
+    --borda: 2px solid #FFFFFF10;
+    --font-primary: 'Inter', sans-serif;
+    --font-title: 'Montserrat', sans-serif;
+    --font-stats: 'Teko', sans-serif;
+}
+
+.body {
+    margin: 10px;
+    height: 100vh ;
+    border: var(--borda);
+    border-radius: 8px;
+    background-color: var(--fundo);
+    box-shadow: 0 0 20px 5px #FFFFFF10;
+    font-family: var(--font-primary);
+    color: var(--texto);
+    text-transform: uppercase;
+    display: flex;
+    flex-direction: row;
+}
+
+.lateral-esquerda{
+    display: block;
+    background-color: var(--fundo-lateral);
+    color: var(--off-white);
+    padding: 20px;
+    width: 300px;
+    min-height: 100vh;
+}
+
+
+#foto{
+  width: 200px;
+  height: 200px;
+  margin: 5px;      
+  padding: 5px;
+  border-radius: 100px;
+  margin-left: 15px;
+  border: 3px solid rgb(0, 140, 255);
+}
+.nome-perfil{
+    padding: 5px;
+    font-family: var(--font-title);
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    font-size: 15px;
+}
+.email{
+    font-size: 20px;
+    margin-left: 20px;
+    font-family: var(--font-stats);
+}
+
+.botao{
+    align-items: center;
+    display: flex;
+    padding: 25px;
+    gap: 15px;
+    row-gap: 50px;
+    font-size: 20px;
+}
+
+.botao:hover{
+    border-bottom: 2px solid black; /* destaca a aba selecionada */
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateX(5px);
+}
+
+.lateral-direita{
+    flex: 1;
+    background-color: #c1cecf;
+    color: rgb(226, 219, 219);
+    height: 100%;
+    gap: 300px;
+    padding: 50px;
+    height: 100%;
+    row-gap: 40px;
+    
+   
+}
+
+.menu{
+    display: flex;
+    color: rgb(27, 25, 25);
+    gap: 1100px;
+    size: 800px;
+    
+}
+.fa-bars:hover{
+    border-bottom: 2px solid black; /* destaca a aba selecionada */
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.flex{
+    display: flex;
+}
+
+.block{
+    display: block;
+}
+
+.quadrado{
+    background-color: #f1e9e9;
+    height: 200px;
+    width: 300px; 
+    display: block;
+
+    
+}
+
+.quadrados{
+    gap: 70px;
+    display: flex;
+    padding-top: 40px;
+    padding-bottom: 70px
+}
+
+.textoquadrado{
+    color: black;
+    padding: 20px;
+    font-size: 21px
+    
+}
+
+.numeros{
+    text-align: center;
+    color:black;
+    font-size: 50px;
+    padding-top: 10px;
+}
+
+.retangulo1, .retangulo2{
+    width: 1040px;
+    height: 200px;
+    background-color: #f1e9e9;
+    color: black;
+    margin-bottom: 70px;
+    
+}
+
+.retangulo3{
+    width: 300px;
+    height: 470px;
+    background-color: #f1e9e9;
+    color: black;
+    padding-left: 70px;
+    text-align: center;;
+    
+}
+
+.retangulos{
+    display: flex;
+    gap: 70px;
+}
